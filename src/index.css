@@ -1,0 +1,17 @@
+/* frontend/src/index.css */
+
+/* Reset / full-bleed */
+* { box-sizing: border-box; }
+html, body { width: 100%; height: 100%; margin: 0; padding: 0; }
+body { min-height: 100%; }
+
+/* ✅ IMPORTANT: remove Vite template clamp */
+#root {
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+
+/* Optional: keep links normal */
+a { color: inherit; text-decoration: none; }
